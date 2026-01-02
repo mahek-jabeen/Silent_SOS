@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "519070618959",
+    "project_id": "silent-sos-c6443",
+    "storage_bucket": "silent-sos-c6443.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:519070618959:android:1ec498d158532ed177213a",
+        "android_client_info": {
+          "package_name": "com.example.dev"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "519070618959-n0b1s6smaek2tphm0li6puq56jvt77mv.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.dev",
+            "certificate_hash": "0a17ceb0eed32b9967c56ebb823280bf4942d612"
+          }
+        },
+        {
+          "client_id": "519070618959-duk4gm47gtji4ph7f4ukh3fh6hkpvd3s.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDaX7IJdAPU6Y1ZH6b29OlLq6ztXgHfz_4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "519070618959-duk4gm47gtji4ph7f4ukh3fh6hkpvd3s.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
